@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RubyVoice Mixer</title>
+<meta name="description" content="Mixer mikrofon dan voice changer untuk Windows.">
+<link rel="icon" href="img/logo.png">
+<style>
+:root{--bg:#eee4e8;--card:#faf5f6;--ink:#481e2c;--soft:#7d5260;--ruby:#d6183e;--deep:#8c0a28}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,"Segoe UI",sans-serif}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+.hero{position:relative;isolation:isolate;color:#fff;text-align:center;padding:110px 20px 120px;background:url(img/utama.png) center top/cover}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(160deg,rgba(140,10,40,.94),rgba(72,8,28,.86) 55%,rgba(214,24,62,.80))}
+.hero img{margin:0 auto 12px}
+h1{font-size:clamp(2.3rem,7vw,4.4rem);line-height:1.05;margin:0 0 14px;letter-spacing:-.02em}
+.hero p{font-size:clamp(1.05rem,2.5vw,1.35rem);max-width:640px;margin:0 auto 30px}
+.btn{display:inline-block;background:#fff;color:var(--deep);font-weight:700;text-decoration:none;padding:14px 30px;border-radius:40px;margin:6px;border:2px solid #fff}
+.btn.line{background:none;color:#fff}
+.lang{position:absolute;top:14px;right:16px;border:1px solid #fff;background:none;color:#fff;border-radius:20px;padding:5px 14px;cursor:pointer;font:inherit;font-size:.9rem}
+.big{margin:-60px auto 40px;border-radius:18px;box-shadow:0 20px 60px rgba(90,20,40,.3);position:relative}
+h2{font-size:1.8rem;margin:56px 0 18px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+article{background:var(--card);border-radius:20px;padding:20px 24px;box-shadow:0 8px 24px rgba(130,60,85,.14)}
+article h3{margin:0;color:var(--ruby)} article p{margin:6px 0 0}
+figure{margin:0} figure img{border-radius:14px;box-shadow:0 8px 24px rgba(130,60,85,.2)} figcaption{color:var(--soft);padding-top:8px;text-align:center}
+.gal{grid-template-columns:repeat(auto-fit,minmax(440px,1fr))}
+@media(max-width:520px){.gal{grid-template-columns:1fr}}
+a{color:var(--deep)}
+footer{margin-top:64px;padding:28px 0 40px;border-top:1px solid #d9c8ce;color:var(--soft);font-size:.9rem}
+html:not([data-lang=en]) .en,html[data-lang=en] .id{display:none}
+</style>
+</head>
+<body>
+<header class="hero">
+<button class="lang" type="button" onclick="document.documentElement.dataset.lang=document.documentElement.dataset.lang==='en'?'':'en'">ID / EN</button>
+<img src="img/logo.png" alt="" width="96" height="96">
+<h1>RubyVoice Mixer</h1>
+<p><span class="id">Mixer mikrofon, voice changer, dan soundboard gratis untuk Windows. Dipakai di Discord, Roblox, dan OBS.</span><span class="en" lang="en">A free microphone mixer, voice changer and soundboard for Windows, made for Discord, Roblox and OBS.</span></p>
+<a class="btn" href="https://github.com/Voucherny/rubyvoicemixer/releases/latest"><span class="id">Download untuk Windows</span><span class="en" lang="en">Download for Windows</span></a>
+<a class="btn line" href="#support">❤ Support Kreator</a>
+</header>
+<main class="wrap">
+<img class="big" src="img/utama.png" alt="RubyVoice Mixer" width="1600" height="1075">
+<h2><span class="id">Fitur</span><span class="en" lang="en">Features</span></h2><div class="grid"><article><h3>Voice changer</h3><p><span class="id">Anime, Host, Robot, Demon, Autotune dan banyak lagi.</span><span class="en" lang="en">Anime, Host, Robot, Demon, Autotune and more.</span></p></article><article><h3><span class="id">Hapus noise</span><span class="en" lang="en">Noise removal</span></h3><p><span class="id">Mengurangi suara kipas, desis, dan bising ruangan.</span><span class="en" lang="en">Cuts fan, hiss and room noise.</span></p></article><article><h3><span class="id">Soundboard reaktif</span><span class="en" lang="en">Reactive soundboard</span></h3><p><span class="id">Suara otomatis saat Anda diam, teriak, atau tertawa.</span><span class="en" lang="en">Sounds that play by themselves when you go quiet, shout or laugh.</span></p></article><article><h3>Equalizer & reverb</h3><p><span class="id">Parametric EQ, reverb, gate, limiter, de-esser.</span><span class="en" lang="en">Parametric EQ, reverb, gate, limiter, de-esser.</span></p></article><article><h3><span class="id">Audio aplikasi</span><span class="en" lang="en">App audio</span></h3><p><span class="id">Bagikan suara Spotify atau YouTube lewat mic.</span><span class="en" lang="en">Share Spotify or YouTube sound through your mic.</span></p></article><article><h3>3 mixer</h3><p><span class="id">Siapkan tiga setelan dan jalankan dari satu jendela.</span><span class="en" lang="en">Keep three setups and run them from one window.</span></p></article></div>
+<h2><span class="id">Tampilan</span><span class="en" lang="en">Screenshots</span></h2><div class="grid gal"><figure><a href="img/reaktif.png"><img src="img/reaktif.png" alt="reaktif" loading="lazy" width="1600" height="1075"></a><figcaption><span class="id">Soundboard reaktif</span><span class="en" lang="en">Reactive soundboard</span></figcaption></figure><figure><a href="img/equalizer.png"><img src="img/equalizer.png" alt="equalizer" loading="lazy" width="1600" height="1075"></a><figcaption>Parametric equalizer</figcaption></figure><figure><a href="img/voice-changer.png"><img src="img/voice-changer.png" alt="voice-changer" loading="lazy" width="1600" height="1075"></a><figcaption>Voice changer</figcaption></figure><figure><a href="img/support.png"><img src="img/support.png" alt="support" loading="lazy" width="1600" height="1075"></a><figcaption>Support Kreator</figcaption></figure></div>
+<h2><span class="id">Cara pasang</span><span class="en" lang="en">Install</span></h2>
+<ol>
+<li><span class="id">Pasang</span><span class="en" lang="en">Install</span> <a href="https://vb-audio.com/Cable/">VB-CABLE</a><span class="id">, lalu restart PC.</span><span class="en" lang="en">, then restart your PC.</span></li>
+<li><span class="id">Unduh <b>RubyVoiceMixer-Setup.zip</b> dari <a href="https://github.com/Voucherny/rubyvoicemixer/releases">halaman rilis</a>, ekstrak, lalu jalankan.</span><span class="en" lang="en">Download <b>RubyVoiceMixer-Setup.zip</b> from the <a href="https://github.com/Voucherny/rubyvoicemixer/releases">releases page</a>, unzip and run it.</span></li>
+<li><span class="id">Di Discord, Roblox, atau OBS, pilih mikrofon <b>CABLE Output</b>.</span><span class="en" lang="en">In Discord, Roblox or OBS, choose the <b>CABLE Output</b> microphone.</span></li>
+</ol>
+<p><span class="id">Aplikasi ini belum ditandatangani secara digital, jadi Windows SmartScreen bisa menampilkan peringatan.</span><span class="en" lang="en">The app is not code-signed, so Windows SmartScreen may show a warning.</span></p>
+<h2 id="support">Support Kreator</h2>
+<p><span class="id">Buka aplikasinya, lalu tekan <b>❤ Support Kreator</b> di pojok kanan atas untuk melihat QRIS. Terima kasih banyak atas dukungannya!</span><span class="en" lang="en">Open the app and press <b>❤ Support Kreator</b> at the top right to see the QRIS code. Thank you for your support!</span></p>
+<footer><span class="id">Pengenalan tawa memakai YAMNet dari Google</span><span class="en" lang="en">Laughter detection uses YAMNet by Google</span> (<a href="NOTICE.txt">notice</a>, <a href="YAMNET-LICENSE.txt">Apache 2.0</a>).</footer>
+</main>
+</body>
+</html>
